@@ -1,3 +1,5 @@
+
+
 # LaraQL
 
 Laravel API resource is a fantastic feature to make REST API.  We are using it to transform eloquent models to  json responses.
@@ -176,7 +178,6 @@ DELETE        /divisions/{id}              destroy divisions.destroy
 	  - [One To Many](#one-to-many)
 	- [Field Mutation](#field-mutation)
   
-      
       
 
 
@@ -421,8 +422,9 @@ protected $one2manyFields = [
 ```
 ### Author
 
+Fazlul Kabir Shohag
+
 
 ### License
 
 LaraQL package is licensed under the MIT License
-
